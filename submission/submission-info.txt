@@ -1,0 +1,79 @@
+MULTI-ENVIRONMENT APPLICATION DEPLOYMENT ASSESSMENT
+
+Project Name: Multi-Environment Application Deployment
+
+GitHub Username: shinebinoy1993-ux
+
+Project Description:
+Containerized a React frontend, Development Flask backend, Production Flask backend, and MongoDB database using Docker and Docker Compose.
+
+Technologies Used:
+
+Docker
+
+Docker Compose
+
+Python Flask
+
+React
+
+Node.js
+
+Nginx
+
+MongoDB
+
+PowerShell
+
+Deployment Ports:
+
+Frontend: 3000
+
+Development Backend: 3001
+
+Production Backend: 3002
+
+MongoDB: 27017 (internal Docker network)
+
+Application URLs:
+
+http://localhost:3000
+
+http://localhost:3000/dev
+
+http://localhost:3000/prod
+
+API Endpoints:
+
+http://localhost:3001/api/tickets
+
+http://localhost:3002/api/tickets
+
+Verification:
+
+Docker images built successfully.
+
+All four containers started successfully.
+
+MongoDB health check passed.
+
+Frontend homepage loaded successfully.
+
+Development and Production pages loaded successfully.
+
+Both backend API endpoints returned successful responses.
+
+Database:
+Separate databases are configured for Development and Production.
+
+Submission Contents:
+
+Dockerfiles
+
+Docker Compose configuration
+
+Environment configuration files
+
+README documentation
+
+Screenshots and testing evidence
